@@ -148,8 +148,6 @@ jupyter notebook notebooks/SafeSurg_Vision.ipynb
 - **Leen Hassan Alshahrani**
 - **Somayah Mohammed Alqahtani**
 
-**Supervisor:** Hasan Kamal
-
 College of Computer Science, King Khalid University — AI Community, Giftedness and Talent Unit
 
 ## References

@@ -1,0 +1,5 @@
+Research Question,Measure,Baseline,Proposed,Interpretation
+RQ1,Macro flip rate,0.23824967778490969,0.20362416788795823,Lower is better
+RQ1,Macro probability variation,0.20698254803816477,0.1427976389726003,Lower is better
+RQ2,Macro error-detection AUROC,0.6270243519239928,0.7068294799192003,Higher is better
+RQ2,AURC,0.23514694659969732,0.15822459972343716,Lower is better

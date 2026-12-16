@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "SafeSurg-Vision: Reliable Temporal and Evidential Critical View of Safety Verification"
+authors:
+  - family-names: Alshahrani
+    given-names: Leen Hassan
+  - family-names: Alqahtani
+    given-names: Somayah Mohammed
+date-released: 2026-09-10
+repository-code: "https://github.com/somayahAlqahtani/SafeSurg-Vision"
+license: MIT
